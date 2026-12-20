@@ -1,0 +1,31 @@
+NWN2 ClientExtension V2 - Binary Distribution License
+
+Copyright (c) 2026 Septirage. All rights reserved except as granted below.
+
+This license applies to the compiled files published in this repository
+(ClientExtension.hdl, NWLauncher.exe and the other files of each release).
+The source code is not covered and is not published here. It is expected to
+be released later under an open-source license, which will replace this text.
+
+Permission is granted to:
+
+1. Use these files, free of charge, for any purpose, with your own copy of
+   Neverwinter Nights 2.
+2. Redistribute the official release archives, unmodified and free of charge,
+   as long as this license file and the credits of the README are kept with
+   them.
+
+You may not:
+
+1. Sell these files, or distribute them as part of a paid product.
+2. Redistribute modified versions of these files while presenting them as the
+   official release.
+
+Credits: this project is based on the behavior of NWN2 Client Extension
+1.0.0.32 by Skywing. Any redistribution must keep this credit.
+
+No warranty: these files are provided "as is", without warranty of any kind.
+The authors are not liable for any damage resulting from their use.
+
+This project is not affiliated with, or endorsed by, the publishers or the
+developers of Neverwinter Nights 2.
