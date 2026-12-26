@@ -1,5 +1,33 @@
 # Change log
 
+## Version 2.0.0.1
+
+### Extension (`ClientExtension.hdl`)
+
+**Performance**
+
+- Better frame rate in scenes with many visual effects.
+- The area map now costs much less performance.
+- New in-game frame limiter (`/maxfps`, 60 by default).
+
+**New features**
+
+- Player / DM button on the main menu.
+- Login no longer waits for the old master server; the account password is optional.
+
+**Fixes**
+
+- The menu frame limiter now also works when the game is in the background.
+- Trees no longer bend more when the frame rate is higher.
+- Fixed scaled-down objects not being lit by nearby lights.
+- Fixed missing feats in the context menu when a character has many of them.
+- Fixed a few other game bugs (camera mode setting, conversation camera, game time calculations).
+
+### Launcher 2.0.1.0 (`NWLauncher.exe`)
+
+- Faster game startup.
+- The launcher now starts the game located in its own folder first.
+
 ## Version 2.0.0.0
 
 ClientExtension V2 is a new implementation of Client Extension for Neverwinter Nights 2 (1.23.1765). It aim to do everything Skywing's Client Extension 1.0.0.32 did, and adds its own fixes and features.
