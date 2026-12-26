@@ -14,6 +14,7 @@
 
 - Player / DM button on the main menu.
 - Login no longer waits for the old master server; the account password is optional.
+- Override subfolders can be excluded. Create `ClientExtension.ini` next to `ClientExtension.hdl`, with a section `[Override]` and a line such as `Exclude=ee_*;my_tests` (names separated by `;`, `*` and `?` allowed).
 
 **Fixes**
 
